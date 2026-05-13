@@ -1,0 +1,8 @@
+[package]
+name = "suicafe"
+version = "0.1.0"
+edition = "2024.beta"
+
+# Framework Sui lấy theo phiên bản `sui` CLI (khuyến nghị). Muốn ghim git rev, thêm mục [dependencies] Sui — xem docs.sui.io.
+[addresses]
+suicafe = "0x0"
